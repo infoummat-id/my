@@ -148,13 +148,34 @@
       margin: 0;
       padding-left: 18px;
     }
-
-    .service-card li,
-    .side-box li {
-      margin-bottom: 6px;
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 20px 32px;
+      font-size: 0.85rem;
+      color: var(--muted);
     }
 
-    footer {
+    .footer-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+
+    .disclaimer-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 14px 16px;
+      line-height: 1.6;
+      color: var(--text);
+    }
+
+    .copy {
+      margin: 14px 0 0;
+      text-align: center;
+      color: var(--muted);
+    }
+
       border-top: 1px solid var(--border);
       padding: 20px;
       text-align: center;
@@ -291,8 +312,16 @@
     </aside>
   </main>
 
-  <footer>
-    InfoUmmat — Catatan mandiri, bukan situs resmi instansi. Tanggal rangkuman: 11 Desember 2026.
+    <!-- FOOTER & DISCLAIMER AMAN -->
+  <footer id="disclaimer">
+    <div class="footer-inner">
+      <div class="disclaimer-box">
+        <strong>DISCLAIMER (PENYANGKALAN):</strong> Website InfoUmmat dikelola secara mandiri sebagai sarana literasi dan edukasi publik, serta <strong>bukan situs resmi Kementerian Agama atau Kantor Urusan Agama (KUA)</strong>. Seluruh ketentuan persyaratan, jadwal pelayanan, dan regulasi mengacu sepenuhnya pada peraturan perundang-undangan yang berlaku di kantor pelayanan resmi setempat.
+      </div>
+      <p class="copy">&copy; 2026 InfoUmmat — Portal Literasi &amp; Informasi Keumatan.</p>
+    </div>
   </footer>
+
 </body>
 </html>
+
